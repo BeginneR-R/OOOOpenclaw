@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build:debug",
+      "type": "shell",
+      "command": "node",
+      "args": [
+        "scripts/tsdown-build.mjs"
+      ],
+      "options": {
+        "env": {
+          "OPENCLAW_BUILD_SOURCEMAP": "true"
+        }
+      },
+      "problemMatcher": [],
+      "detail": "Build project with sourcemap for debugging"
+    }
+  ]
+}
